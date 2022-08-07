@@ -8,12 +8,12 @@ Welcome to the publish wiki!
 <body>
 <hr>
 <H1>天野晃</H1> Ph.D. (Informatics), Tsukuba University.
-<br>National Institute for Materials Science.
 <br>National Institute of Informatics.
 <br><a href=mailto:amano.au1@gmail.com>amano.au1@gmail.com</a>
 <br>
 <br>過去の所属
 <ul>
+<li>物質・材料研究機構
 <li>筑波大学
 <li>理化学研究所
 <li>農業生物資源研究所（現在の農研機構）
