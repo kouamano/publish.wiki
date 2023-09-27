@@ -55,7 +55,7 @@ p. 677-690, 2011.
 <li>Ichikawa H., Nakamura H., Hakata M., Kajikawa M., Ando S., <u>Amano K.</u>, Toki N., Higashi N., Fujita M., Enju A., Seki M., Nakazawa M., Ichikawa T., Matsui M., Shinozaki K., Miyao A., Toki S., and Hirochika H. FOX Hunting System: A Genome-wide Functional Analysis of Rice Genes using Transgenic Plants. The International Society for Plant Molecular Biology. Adelaide, 2006.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Current status and flow analysis of posted papers in Biorxiv. IFLA WLIC Poster Session. Athens, 2019-08-27 -- 28.  
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. An analysis of published journals for papers posted on bioRXiv. Proceedings of the Association for Information Science and Technology. Vol. 56, Issue 1, 2019. DOI: 10.1002/pra2.175 
-<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. How Preprint Affects the Publishing Process: Duration of the Peer Review Process between bioRxiv and Journal Papers. ASIS&T 85th Annual Meeting. 
+<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. How Preprint Affects the Publishing Process: Duration of the Peer Review Process between bioRxiv and Journal Papers. ASIS&T 85th Annual Meeting. 2022.
 
 </ul>
 <hr>
