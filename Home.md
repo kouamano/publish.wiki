@@ -56,7 +56,7 @@ p. 677-690, 2011.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Current status and flow analysis of posted papers in Biorxiv. IFLA WLIC Poster Session. Athens, 2019-08-27 -- 28.  
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. An analysis of published journals for papers posted on bioRXiv. Proceedings of the Association for Information Science and Technology. Vol. 56, Issue 1, 2019. DOI: 10.1002/pra2.175 
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. How Preprint Affects the Publishing Process: Duration of the Peer Review Process between bioRxiv and Journal Papers. ASIS&T 85th Annual Meeting. 2022.
-
+<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u> and Rie Kominami. The Pivotal Role of Preprint Platforms in Disseminating COVID-19 Research: A Global Investigation of Country-Level Activities. The 25th International Conference on Asia-Pacific Digital Libraries. 2023.
 </ul>
 <hr>
 <H2>その他の論文・発表・資料</H2><ul>
