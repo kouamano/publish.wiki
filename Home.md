@@ -1,4 +1,3 @@
-Welcome to the publish wiki!
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=EUC-JP">
