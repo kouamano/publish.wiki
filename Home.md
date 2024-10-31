@@ -6,7 +6,7 @@
 
 <body>
 <hr>
-<H1>天野晃</H1> Ph.D. (Informatics), Tsukuba University.
+<H1>天野晃</H1> Ph.D. (Informatics),
 <br>National Institute of Informatics.
 <br><a href=mailto:amano.au1@gmail.com>amano.au1@gmail.com</a>
 <br>
