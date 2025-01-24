@@ -41,7 +41,7 @@ p. 677-690, 2011.
 <li><u>天野晃</u>, 児玉閲, 柴田大輔, 小野寺夏生. 引用データに基づく自然科学領域における学術研究分野間の関係. 情報メディア研究 Vol. 12 No. 1 p. 28-41, 2013. DOI:[https://doi.org/10.11304/jims.12.14]
 <li><u>天野晃</u>, 山之内 昭博, 杉本 学, 和田 匡路. クラスターの単純さに注目したデータ•クラスタリングの高精度化とそのケモインフォマティクスへの応用. Journal of Computer Chemistry, Japan. Vol. 16 No. 5 p. 167-169, 2018. DOI:[https://doi.org/10.2477/jccj.2017-0062]
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. An analysis of published journals for papers posted on bioRXiv. Proceedings of the Association for Information Science and Technology. Vol. 56, Issue 1, p.783-784. 2019. DOI: 10.1002/pra2.175 
-<li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Study of the Influence of Preprint in bioRχiv for Peer Review and Acceptance Time of PLOS ONE. bioRxiv. ASIS&T. 2020. DOI[https://doi.org/10.1002/pra2.398],Vol.57 Issue.1, pp.e398
+<li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. The influence of bioRχiv on PLOS ONE's peer-review and acceptance time. ASIS&T. 2020. DOI[https://doi.org/10.1002/pra2.398],Vol.57 Issue.1, pp.e398
 <li><u>天野晃</u>, 坂本浩一. 知識情報構造の形式記述と解釈可能性についての展望. 情報知識学会誌 Vol. 31 No. 1 p.71, 2021.
 <li>Sae Dieb, <u>Kou Amano</u>, Kosuke Tanabe, Daitetsu Sato, Masashi Ishii & Mikiko Tanifuji. Creating research topic map for NIMS SAMURAI database using natural language processing approach. Science and Technology of Advanced Materials: Methods, Volume 1, 2021 - Issue 1.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. How Preprint Affects the Publishing Process: Duration of the Peer Review Process between bioRxiv and Journal Papers. ASIS&T 85th Annual Meeting. Vol. 59, Issue 1, p.505-509. 2022.
