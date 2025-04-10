@@ -7,11 +7,12 @@
 <body>
 <hr>
 <H1>天野晃</H1> Ph.D. (Informatics),
-<br>National Institute of Informatics.
+<br>鹿児島大学
 <br><a href=mailto:amano.au1@gmail.com>amano.au1@gmail.com</a>
 <br>
 <br>過去の所属
 <ul>
+<li>国立情報学研究所
 <li>物質・材料研究機構
 <li>筑波大学
 <li>理化学研究所
