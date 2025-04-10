@@ -49,7 +49,7 @@ p. 677-690, 2011.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. How Preprint Affects the Publishing Process: Duration of the Peer Review Process between bioRxiv and Journal Papers. Proceedings of the Association for Information Science and Technology. Vol. 59, Issue 1, p.505-509. 2022.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u> and Rie Kominami. The Pivotal Role of Preprint Platforms in Disseminating COVID-19 Research: A Global Investigation of Country-Level Activities. The 25th International Conference on Asia-Pacific Digital Libraries. (LNCS,volume 14458, p.82-89). 2023. 
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. "The Impact of Preprints on COVID-19 Research Dissemination: A Quantitative Analysis of Journal Publications". Proceedings of the Association for Information Science and Technology Vol.61  No.1 p.1113-1116. 2024. DOI[https://doi.org/10.1002/pra2.1202]
-<li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. Preprints vs. Journal Articles: Citation Impact in COVID-19 Research. JCDL '24: Proceedings of the 24th ACM/IEEE Joint Conference on Digital Libraries. Article No.: 27, p.1-5. 2025. DOI[https://dl.acm.org/doi/proceedings/10.1145/3677389]
+<li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. Preprints vs. Journal Articles: Citation Impact in COVID-19 Research. JCDL '24: Proceedings of the 24th ACM/IEEE Joint Conference on Digital Libraries. Article No.: 27, p.1-5. 2025. DOI[https://doi.org/10.1101/2024.11.08.622753]
 </ul>
 <hr>
 
