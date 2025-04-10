@@ -26,6 +26,7 @@
 <li>東京農業大学
 </ul>
 <hr>
+
 <H2>査読付き論文</H2><ul>
 <li><u>Kou Amano</u>, Hiroaki Ichikawa, Hidemitsu Nakamura, Hisataka Numa, Kaoru Fukami-Kobayashi, Yosiaki Nagamura and Natsuo Onodera. Self-organizing clustering: non-hierarchical clustering for large scale DNA sequence data. IPSJ Transactions on Bioinformatics Vol.48 No.SIG5 (TBIO2) p.49-53, 2007., IPSJ Digital Courier Vol.3 p.193-197, 2007.
 <li>Hidemitus Nakamura, Makoto Hakata, <u>Kou Amano</u>, Akio Miyao, Naoko Toki,
@@ -46,10 +47,12 @@ p. 677-690, 2011.
 <li><u>天野晃</u>, 坂本浩一. 知識情報構造の形式記述と解釈可能性についての展望. 情報知識学会誌 Vol. 31 No. 1 p.71-89, 2021.
 <li>Sae Dieb, <u>Kou Amano</u>, Kosuke Tanabe, Daitetsu Sato, Masashi Ishii & Mikiko Tanifuji. Creating research topic map for NIMS SAMURAI database using natural language processing approach. Science and Technology of Advanced Materials: Methods, Volume 1, Issue 1. p.2-11. 2021. 
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. How Preprint Affects the Publishing Process: Duration of the Peer Review Process between bioRxiv and Journal Papers. Proceedings of the Association for Information Science and Technology. Vol. 59, Issue 1, p.505-509. 2022.
-<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u> and Rie Kominami. The Pivotal Role of Preprint Platforms in Disseminating COVID-19 Research: A Global Investigation of Country-Level Activities. The 25th International Conference on Asia-Pacific Digital Libraries. 2023. (LNCS,volume 14458, p.82-89).
+<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u> and Rie Kominami. The Pivotal Role of Preprint Platforms in Disseminating COVID-19 Research: A Global Investigation of Country-Level Activities. The 25th International Conference on Asia-Pacific Digital Libraries. (LNCS,volume 14458, p.82-89). 2023. 
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. "The Impact of Preprints on COVID-19 Research Dissemination: A Quantitative Analysis of Journal Publications". Proceedings of the Association for Information Science and Technology Vol.61  No.1 p.1113--p.1116, 2024. https://doi.org/10.1002/pra2.1202
+<li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. Preprints vs. Journal Articles: Citation Impact in COVID-19 Research. JCDL '24: Proceedings of the 24th ACM/IEEE Joint Conference on Digital Libraries. Article No.: 27, Pages 1 - 5, 2025. https://dl.acm.org/doi/proceedings/10.1145/3677389
 </ul>
 <hr>
+
 <H2>査読付き会議</H2><ul>
 <li><u>K. AMANO</u>, H. NAKAMURA, and H. ICHIKAWA. Self-Organizing Clustering : A Novel Non-Hierarchical Method for Clustering Large Amount of DNA Sequences. Genome Informatics 14, p.575-576, 2003.
 <li><u>Kou Amano</u>, Hidemitsu Nakamura, Hisataka Numa, Yosiaki Nagamura, Hiroaki Ichikawa, and Kaoru Fukami-Kobayashi. Frame-Cluster Mapping: Genomewide Analysis for Detection of Localized Signal Regions. The Seventeenth International Conference on Genome Infromatics, P055, 2006.
@@ -59,6 +62,7 @@ p. 677-690, 2011.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Current status and flow analysis of posted papers in Biorxiv. IFLA WLIC Poster Session. Athens, 2019-08-27 -- 28.  
 </ul>
 <hr>
+
 <H2>その他の論文・発表・資料</H2><ul>
 <li>天野晃. 国内大学のホームページ間のリンク関係. 日本図書館情報学会49回研究大会, 2001.
 <li>天野晃. ウェボメトリクス -方法論とツールの実装-. 情報メディア学会第1回研究大会発表資料, p.49-50. 2002.
@@ -135,11 +139,13 @@ p. 677-690, 2011.
 <li>長瀬友樹, 大波純一, 天野晃, 山地一禎. "学術情報検索サービスCiNiiの機械翻訳活用による海外利用者拡大の試み". 情報知識学会誌, Vol.34 No.2 p.121--p.126. 2024.
 </ul>
 <hr>
+
 <H2>プログラムソースコード</H2>
 <ul>
 <li><a href="https://github.com/kouamano">https://github.com/kouamano</a>
 </ul>
 <hr>
+
 <H2>社会貢献活動</H2>
 <ul>
 <li>[講演] 「DNA解析」. Mathematicaユーザ会2004年度第1回ワークショップ, 2004.
@@ -174,12 +180,14 @@ p. 677-690, 2011.
 <li>[理事] 情報知識学会理事. 2022--.
 </ul>
 <hr>
+
 <H2>受賞等(共同研究含む)</H2>
 <ul>
 <li>Faculty of 1000 Biology: A genome-wide gain-of-function analysis of rice genes using the FOX-hunting system. 2007.
 <li>2007年度 IPSJ Digital Courier 船井若手奨励賞: Self-organizing Clustering: Non-hierarchical Clustering for Large Scale DNA Sequence Data. 2008.
 </ul>
 <hr>
+
 <H2>研究助成</H2>
 <ul>
 <li>農業生物資源研究所グリーンテクノ計画:EF1001/EF1004. 2005-2006.
@@ -190,6 +198,7 @@ p. 677-690, 2011.
 <li>科研19k12707(基盤C), 研究分担者. 2019年度開始.
 </ul>
 <hr>
+
 <h2>担当科目</h2>
 <ul>
 <li>筑波大学 情報学群 知識情報・図書館学類 2013年度 知識構造化法
