@@ -48,7 +48,7 @@ p. 677-690, 2011.
 <li>Sae Dieb, <u>Kou Amano</u>, Kosuke Tanabe, Daitetsu Sato, Masashi Ishii & Mikiko Tanifuji. Creating research topic map for NIMS SAMURAI database using natural language processing approach. Science and Technology of Advanced Materials: Methods, Volume 1, Issue 1. p.2-11. 2021. 
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. How Preprint Affects the Publishing Process: Duration of the Peer Review Process between bioRxiv and Journal Papers. Proceedings of the Association for Information Science and Technology. Vol. 59, Issue 1, p.505-509. 2022.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u> and Rie Kominami. The Pivotal Role of Preprint Platforms in Disseminating COVID-19 Research: A Global Investigation of Country-Level Activities. The 25th International Conference on Asia-Pacific Digital Libraries. (LNCS,volume 14458, p.82-89). 2023. 
-<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, Kou Amano, Rie Kominami, Role
+<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami, Role
 of Preprints in Scholarly Communication on COVID-19: A Quantitative Survey of medRxiv and
 bioRxiv, Proceedings of ISSI 2023 – the 19th International Conference of the International Society for
 Scientometrics and Informetrics 3 89-90 2023, 10.5281/zenodo.10652220
