@@ -66,7 +66,7 @@ Scientometrics and Informetrics 3 89-90 2023, 10.5281/zenodo.10652220
 <li>Makoto Hakata, Hidemitsu Nakamura, Takayuki Asano, Mariko Kajikawa, <u>Kou Amano</u>, Naoko Toki, Naoyuki Higashi, Miki Fujita, Akiko Enju, Motoaki Seki, Miki Nakazawa, Takanari Ichikawa, Kazuo Shinozaki, Minami Matsui, Setsuko Komatsu, Akio Miyao, Seiichi Toki, Hirohiko Hirochika and Hiroaki Ichikawa. Genome-wide Functional Analysis of Rice Genes Using FOX Hunting System.  2. Analysis and Identification of Introduced cDNAs in the FOX-rice Lines. The International Society for Plant Molecular Biology. Adelaide, 2006, p.107.
 <li>Ichikawa H., Nakamura H., Hakata M., Kajikawa M., Ando S., <u>Amano K.</u>, Toki N., Higashi N., Fujita M., Enju A., Seki M., Nakazawa M., Ichikawa T., Matsui M., Shinozaki K., Miyao A., Toki S., and Hirochika H. FOX Hunting System: A Genome-wide Functional Analysis of Rice Genes using Transgenic Plants. The International Society for Plant Molecular Biology. Adelaide, 2006.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Current status and flow analysis of posted papers in Biorxiv. IFLA WLIC Poster Session. Athens, 2019-08-27 -- 28.  
-<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. "Title". ICADL 2025 準備中.
+<li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Data Papers in Scholarly Communication: Patterns of Publication and Citation Performance. ICADL 2025. Bonifacio Global City, Taguig, Metro Manila, Philippines. 2025 Dec 3-5.
 </ul>
 <hr>
 
