@@ -55,6 +55,7 @@ Scientometrics and Informetrics 3 89-90 2023, 10.5281/zenodo.10652220
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. "The Impact of Preprints on COVID-19 Research Dissemination: A Quantitative Analysis of Journal Publications". Proceedings of the Association for Information Science and Technology Vol.61  No.1 p.1113-1116. 2024. DOI[https://doi.org/10.1002/pra2.1202]
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. The Impact of Preprints on the Citations of Journal Articles Related to COVID-19. Volume 15494 LNCS, p.57-69. 26th International Conference on Asia-Pacific Digital Libraries, ICADL 2024. 2025.
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. Preprints vs. Journal Articles: Citation Impact in COVID-19 Research. JCDL '24: Proceedings of the 24th ACM/IEEE Joint Conference on Digital Libraries. Article No.: 27, p.1-5. 2025. DOI[https://doi.org/10.1145/3677389.3702527]
+<li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Data Papers in Scholarly Communication: Patterns of Publication and Citation Performance. Intelligence and Equity: Shaping the Future of Knowledge. Volume 16242 LNCS, p.293-308. 2025. DOI[https://doi.org/10.1007/978-981-95-4861-3_25]
 </ul>
 <hr>
 
