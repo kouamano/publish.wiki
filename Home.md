@@ -33,8 +33,7 @@
  Mariko Kajikawa, Jinhuan Pang, Naoyuki Higashi, Shigeko Ando, Seiichi Toki, Mik
 i Fujita, Akiko Enju, Motoaki Seki, Miko Nakazawa, Takanari Ichikawa, Kazuo Shin
 ozaki, Minami Matsui, Yoshiaki Nagamura, Hirohiko Hirochika and Hiroaki Ichikawa. A genome-wide gain-of-function analysis of rice genes using the FOX-hunting system. Plant Molecular Biology Vol.65 p.357-371, 2007.
-<li><u>天野晃</u>, 児玉閲. 引用にもとづく雑誌クラスタリング法の開発. 情報メディ
-ア研究 Vol. 7 No. 1 p. 63-73, 2008.
+<li><u>天野晃</u>, 児玉閲. 引用にもとづく雑誌クラスタリング法の開発. 情報メディア研究 Vol. 7 No. 1 p. 63-73, 2008.
 <li>Makoto Hakata, Hidemitsu Nakamura, Keiko Iida-Okada, Akio Miyao, Mariko Kajikawa, Naoko Imai-Toki, Jinhuan Pang, <u>Kou Amano</u>, Akihiko Horikawa, Tomoko 
 Tsuchida-Mayama, Jianyu Song, Motoko Igarashi, Hiroko K. Kitamoto, Takanari Ichikawa, Minami Matsui, Shoshi Kikuchi, Yoshiaki Nagamura, Hirohiko Hirochika and Hiroaki Ichikawa. 
 Production and characterization of a large population of cDNA-overexpressing transgenic rice plants using Gateway-based full-length cDNA expression libraries. Breeding Science Vol.60 P.575-585, 2010.
@@ -75,8 +74,6 @@ Scientometrics and Informetrics 3 89-90 2023, 10.5281/zenodo.10652220
 <li>天野晃. 国内大学のホームページ間のリンク関係. 日本図書館情報学会49回研究大会, 2001.
 <li>天野晃. ウェボメトリクス -方法論とツールの実装-. 情報メディア学会第1回研究大会発表資料, p.49-50. 2002.
 <li>天野晃. 自己組織化によるDNAシークエンスの分類. 情報メディア学会第5回研究会, 2003.
-<li>東直邦, 他. プロモーター解析用バイナリーベクターの構築とイネへの導入およびその解析. 日本育種学会第105回講演会, 2004.
-<li>中村英光, 他. イネ遺伝子プロモーターの組織特異的発現に関するトランスジェニック解析. 日本育種学会第105回講演会, 2004.
 <li>中村英光, 羽方誠, 梶川真里子, 安藤成子, 天野晃, 土岐尚子, 東直邦, 藤田美紀, 槐亜希子, 関原明, 中澤美紀, 市川尚斉, 篠崎一雄, 松井南, 宮尾安藝雄, 土岐精一, 廣近洋彦, 市川裕章. FOX Hunting Systemを利用したイネ遺伝子の機能解析 1.概要と進捗
 状況. 日本育種学会第107・108回講演会, 2005.
 <li>羽方誠, 中村英光, 浅野敬幸, 梶川真里子, 安藤成子, 天野晃, 土岐尚子, 東直邦, 藤田美紀, 槐亜希子, 関原明, 中澤美紀, 市川尚斉, 篠崎一雄, 松井南, 小松節子, 宮尾安藝雄, 土岐精一, 廣近洋彦, 市川裕章. FOX Hunting Systemを利用したイネ遺伝子の機能解析 2.FOXイネ系統における導入遺伝子の解析. 日本育種学会第107・108回講演会, 2005.
