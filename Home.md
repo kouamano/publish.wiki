@@ -56,6 +56,7 @@ Scientometrics and Informetrics 3 89-90 2023, 10.5281/zenodo.10652220
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. The Impact of Preprints on the Citations of Journal Articles Related to COVID-19. Volume 15494 LNCS, p.57-69. 26th International Conference on Asia-Pacific Digital Libraries, ICADL 2024. 2025.
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. Preprints vs. Journal Articles: Citation Impact in COVID-19 Research. JCDL '24: Proceedings of the 24th ACM/IEEE Joint Conference on Digital Libraries. Article No.: 27, p.1-5. 2025. DOI[https://doi.org/10.1145/3677389.3702527]
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Data Papers in Scholarly Communication: Patterns of Publication and Citation Performance. Intelligence and Equity: Shaping the Future of Knowledge. Volume 16242 LNCS, p.293-308. 2025. DOI[https://doi.org/10.1007/978-981-95-4861-3_25]
+<li>角田裕之, 孫媛, 西澤正己, 刘筱敏, 天野晃, 小南理恵. 研究者・大学院生のためのbioRxivプレプリント活用ガイドー 研究成果の迅速な公開と情報共有のために. NIIテクニカル・レポート (NII-2025-001J). 2026. DOI[https://doi.org/10.20736/0002002348]
 </ul>
 <hr>
 
@@ -144,7 +145,6 @@ Scientometrics and Informetrics 3 89-90 2023, 10.5281/zenodo.10652220
 <li>大波純一, 天野晃. CiNii Research. 実験医学増刊, Vol. 40 No. 17 p.55--p.58, 2022.
 <li>天野晃, 南山泰之, 大波純一, 遠藤晴義, 長瀬友樹, 山地一禎. CiNii のログから見るユーザーアクセスグラフの計量分析. 情報知識学会誌, Vol.34 No.2 p.113--p.120. 2024.
 <li>長瀬友樹, 大波純一, 天野晃, 山地一禎. 学術情報検索サービスCiNiiの機械翻訳活用による海外利用者拡大の試み. 情報知識学会誌, Vol.34 No.2 p.121--p.126. 2024.
-<li>角田裕之, 孫媛, 西澤正己, 刘筱敏, 天野晃, 小南理恵. 研究者・大学院生のためのbioRxivプレプリント活用ガイドー 研究成果の迅速な公開と情報共有のために. NIIテクニカル・レポート (NII-2025-001J). 2026. DOI[https://doi.org/10.20736/0002002348]
 </ul>
 <hr>
 
