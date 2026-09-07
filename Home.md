@@ -60,6 +60,7 @@ Scientometrics and Informetrics 3 89-90 2023, 10.5281/zenodo.10652220
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Data Papers in Scholarly Communication: Patterns of Publication and Citation Performance. Intelligence and Equity: Shaping the Future of Knowledge. Volume 16242 LNCS, p.293-308. 2025. DOI[https://doi.org/10.1007/978-981-95-4861-3_25]
 <li>角田裕之, 孫媛, 西澤正己, 刘筱敏, <u>天野晃</u>, 小南理恵. 研究者・大学院生のためのbioRxivプレプリント活用ガイドー 研究成果の迅速な公開と情報共有のために. NIIテクニカル・レポート (NII-2025-001J). 2026. DOI[https://doi.org/10.20736/0002002348]
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Journal-Level Citation Impact of Articles with Dataset Links in Abstracts Identified Using a Generative AI Ensemble. Lecture Notes in Computer Science. p.133-147. 2026. DOI[https://doi.org/10.1007/978-981-92-1527-0_9]
+<li>天野晃, 他. 地域研究活動の指標開発にむけて -文書からの地名抽出-. 情報知識学会第34回年次大会. 2026. (In press)
 </ul>
 <hr>
 
