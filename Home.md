@@ -46,15 +46,15 @@ p. 677-690, 2011.
 <li><u>天野晃</u>, 坂本浩一. 知識情報構造の形式記述と解釈可能性についての展望. 情報知識学会誌 Vol. 31 No. 1 p.71-89, 2021.
 <li>Sae Dieb, <u>Kou Amano</u>, Kosuke Tanabe, Daitetsu Sato, Masashi Ishii & Mikiko Tanifuji. Creating research topic map for NIMS SAMURAI database using natural language processing approach. Science and Technology of Advanced Materials: Methods, Volume 1, Issue 1. p.2-11. 2021. 
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. How Preprint Affects the Publishing Process: Duration of the Peer Review Process between bioRxiv and Journal Papers. Proceedings of the Association for Information Science and Technology. Vol. 59, Issue 1, p.505-509. 2022.
-<li>天野晃, 大波純一, 山地一禎. 国内外における学術情報検索サービスの画面機能比較に基づく評価と特徴の分析. 情報知識学会誌, Vol. 32 No. 2, p.229-235. 2022.
+<li><u>天野晃</u>, 大波純一, 山地一禎. 国内外における学術情報検索サービスの画面機能比較に基づく評価と特徴の分析. 情報知識学会誌, Vol. 32 No. 2, p.229-235. 2022.
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u> and Rie Kominami. The Pivotal Role of Preprint Platforms in Disseminating COVID-19 Research: A Global Investigation of Country-Level Activities. The 25th International Conference on Asia-Pacific Digital Libraries. (LNCS,volume 14458, p.82-89). 2023. 
 <li> Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami, Role
 of Preprints in Scholarly Communication on COVID-19: A Quantitative Survey of medRxiv and
 bioRxiv, Proceedings of ISSI 2023 – the 19th International Conference of the International Society for
 Scientometrics and Informetrics 3 89-90 2023, 10.5281/zenodo.10652220
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. "The Impact of Preprints on COVID-19 Research Dissemination: A Quantitative Analysis of Journal Publications". Proceedings of the Association for Information Science and Technology Vol.61  No.1 p.1113-1116. 2024. DOI[https://doi.org/10.1002/pra2.1202]
-<li>天野晃, 南山泰之, 大波純一, 遠藤晴義, 長瀬友樹, 山地一禎. CiNii のログから見るユーザーアクセスグラフの計量分析. 情報知識学会誌, Vol.34 No.2 p.113--p.120. 2024.
-<li>長瀬友樹, 大波純一, 天野晃, 山地一禎. 学術情報検索サービスCiNiiの機械翻訳活用による海外利用者拡大の試み. 情報知識学会誌, Vol.34 No.2 p.121--p.126. 2024.
+<li><u>天野晃</u>, 南山泰之, 大波純一, 遠藤晴義, 長瀬友樹, 山地一禎. CiNii のログから見るユーザーアクセスグラフの計量分析. 情報知識学会誌, Vol.34 No.2 p.113--p.120. 2024.
+<li>長瀬友樹, 大波純一, <u>天野晃</u>, 山地一禎. 学術情報検索サービスCiNiiの機械翻訳活用による海外利用者拡大の試み. 情報知識学会誌, Vol.34 No.2 p.121--p.126. 2024.
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. The Impact of Preprints on the Citations of Journal Articles Related to COVID-19. Volume 15494 LNCS, p.57-69. 26th International Conference on Asia-Pacific Digital Libraries, ICADL 2024. 2025.
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>, Rie Kominami. Preprints vs. Journal Articles: Citation Impact in COVID-19 Research. JCDL '24: Proceedings of the 24th ACM/IEEE Joint Conference on Digital Libraries. Article No.27, p.1-5. 2025. DOI[https://doi.org/10.1145/3677389.3702527]
 <li>Hiroyuki Tsunoda, Yuan Sun, Masaki Nishizawa, Xiaomin Liu, <u>Kou Amano</u>. Data Papers in Scholarly Communication: Patterns of Publication and Citation Performance. Intelligence and Equity: Shaping the Future of Knowledge. Volume 16242 LNCS, p.293-308. 2025. DOI[https://doi.org/10.1007/978-981-95-4861-3_25]
